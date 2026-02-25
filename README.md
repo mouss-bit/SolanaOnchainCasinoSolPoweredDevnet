@@ -1,0 +1,2 @@
+# SolanaOnchainCasinoSolPoweredDevnet
+EitherWay App - SolanaOnchainCasinoSolPoweredDevnet
